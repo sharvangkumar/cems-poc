@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/cems-poc/static/css/main.e6c13ad2.css",
+    "main.js": "/cems-poc/static/js/main.21dac066.js",
+    "static/js/453.e49ec129.chunk.js": "/cems-poc/static/js/453.e49ec129.chunk.js",
+    "index.html": "/cems-poc/index.html",
+    "main.e6c13ad2.css.map": "/cems-poc/static/css/main.e6c13ad2.css.map",
+    "main.21dac066.js.map": "/cems-poc/static/js/main.21dac066.js.map",
+    "453.e49ec129.chunk.js.map": "/cems-poc/static/js/453.e49ec129.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.21dac066.js"
+  ]
+}
